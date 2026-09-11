@@ -1,0 +1,50 @@
+name = "Manacá-1B"
+url = "https://huggingface.co/menezesbruno/manaca-1b-base"
+release_date = "2026-09"
+license = "Creative Commons Attribution 4.0 International"
+language_varieties = [ "pt-BR" ]
+size = "1.72B"
+base_model = ""
+model_id = "menezesbruno/manaca-1b-base"
+
+[[training_data]]
+name = "GigaVerbo (TucanoBR) — subsample"
+url = "https://huggingface.co/datasets/TucanoBR/GigaVerbo"
+
+[[training_data]]
+name = "Ulysses Tesemõ (USP)"
+url = ""
+
+[[training_data]]
+name = "Wikipedia-pt (2023-11)"
+url = "https://huggingface.co/datasets/wikimedia/wikipedia"
+
+[[origin]]
+name = "Bruno Leonardo Santos Menezes"
+url = "https://www.linkedin.com/in/bruno-menezes-93638b23/"
+
+[[origin]]
+name = "Carlos Leonardo Souza Cardoso"
+url = "cardoso@lncc.br"
+
+[[origin]]
+name = "Fabio Andre Machado Porto"
+url = "fporto@lncc.br"
+
+[[origin]]
+name = "Laboratório Nacional de Computação Científica (LNCC)"
+url = "https://www.gov.br/lncc/pt-br"
+
+[weight_availability]
+available_now = true
+url = "https://huggingface.co/menezesbruno/manaca-1b-base"
+
+[public_api_availability]
+available_now = false
+
+[online_chat_availability]
+available_now = false
+
+[knowledge_cutoff]
+date = ""
+type = ""
