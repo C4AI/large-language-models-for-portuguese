@@ -1,0 +1,19 @@
+name = "AMALIA-RacioCiência-PT"
+url = "https://huggingface.co/amalia-llm/AMALIA-RacioCiencia-PT"
+release_date = "2026-07-01"
+license = "Apache 2.0"
+size = "9B"
+base_model = "AMALIA-9B-1225-SFT"
+model_id = "amalia-llm/AMALIA-RacioCiencia-PT"
+
+[[training_data]]
+name = "amalia-llm/EGSciQA-ptPT-V1"
+url = "https://huggingface.co/datasets/amalia-llm/EGSciQA-ptPT-V1"
+
+[weight_availability]
+available_now = true
+url = "https://huggingface.co/amalia-llm/AMALIA-RacioCiencia-PT"
+
+[knowledge_cutoff]
+date = ""
+type = ""

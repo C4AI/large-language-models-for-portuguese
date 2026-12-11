@@ -1,36 +1,36 @@
-url = "https://www.portugal.gov.pt/pt/gc24/comunicacao/noticia?i=modelo-de-linguagem-em-grande-escala-para-a-lingua-portuguesa"
 name = "Amália"
-release_date = "future"
-license = ""
 language_varieties = [ "pt-PT" ]
-size = "9B"
-base_model = ""
-model_id = ""
-training_data = []
 
 [[origin]]
-name = "Governo de Portugal"
-url = "https://www.base.gov.pt/Base4/pt/resultados/?type=doc_documentos&id=2233342&ext=.pdf"
-
-[[origin]]
-name = "NOVA FCT"
+name = "Universidade NOVA de Lisboa (NOVA FCT)"
 url = "https://www.fct.unl.pt/"
 
 [[origin]]
-name = "IST-UL"
+name = "Instituto Superior Técnico (IST-UL)"
 url = "https://tecnico.ulisboa.pt/pt/"
 
-[weight_availability]
-available_now = false
-planned = true
+[[origin]]
+name = "Universidade de Coimbra"
+url = "https://www.uc.pt/"
+
+[[origin]]
+name = "Universidade do Porto"
+url = "https://www.up.pt/"
+
+[[origin]]
+name = "Universidade do Minho"
+url = "https://www.uminho.pt/"
+
+[[origin]]
+name = "Fundação para a Ciência e a Tecnologia (FCT)"
+url = "https://www.fct.pt/"
+
+[[origin]]
+name = "Agência para a Reforma Tecnológica do Estado (ARTE)"
+url = "https://www.arte.gov.pt/"
 
 [public_api_availability]
 available_now = false
-planned = true
 
 [online_chat_availability]
 available_now = false
-
-[knowledge_cutoff]
-date = ""
-type = ""

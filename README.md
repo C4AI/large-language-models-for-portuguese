@@ -5,6 +5,7 @@ This repository contains a list of large language models tailored for the Portug
 Criteria:
 - Multilingual models are only included if they have been fine-tuned for Portuguese;
 - Only models that can answer queries or questions are considered (not models that only complete sentences);
+- Only text-only (text-to-text) models are included (multimodal models such as vision-language or speech/audio models are excluded);
 - Models with less than 1 billion parameters are not listed.
 
 Models are grouped into "families", usually when they share a name and have been developed by the same team.
