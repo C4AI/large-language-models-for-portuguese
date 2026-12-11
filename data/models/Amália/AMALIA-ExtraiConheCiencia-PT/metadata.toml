@@ -1,0 +1,19 @@
+name = "AMALIA-ExtraiConheCiencia-PT"
+url = "https://huggingface.co/amalia-llm/AMALIA-ExtraiConheCiencia-PT"
+release_date = "2026-07-01"
+license = ""
+size = "9B"
+base_model = "AMALIA-9B-1225-SFT"
+model_id = "amalia-llm/AMALIA-ExtraiConheCiencia-PT"
+
+[[training_data]]
+name = "amalia-llm/SCIERC-PT"
+url = "https://huggingface.co/datasets/amalia-llm/SCIERC-PT"
+
+[weight_availability]
+available_now = true
+url = "https://huggingface.co/amalia-llm/AMALIA-ExtraiConheCiencia-PT"
+
+[knowledge_cutoff]
+date = ""
+type = ""

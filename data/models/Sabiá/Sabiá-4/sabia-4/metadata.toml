@@ -1,0 +1,7 @@
+name = "Sabiá-4"
+url = "https://arxiv.org/abs/2603.10213"
+release_date = "2026-01-19"
+model_id = "sabia-4"
+
+[online_chat_availability]
+available_now = false

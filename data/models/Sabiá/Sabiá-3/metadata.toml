@@ -15,9 +15,7 @@ date = "2023"
 type = "strict"
 
 [public_api_availability]
-available_now = true
-url = "https://docs.maritaca.ai/pt/visao-geral"
+available_now = false
 
 [online_chat_availability]
-available_now = true
-url = "https://chat.maritaca.ai/"
+available_now = false

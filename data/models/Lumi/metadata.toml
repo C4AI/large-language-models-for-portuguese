@@ -1,0 +1,94 @@
+name = "Lumi-4B"
+url = "https://huggingface.co/ceia-research/lumi-4b"
+release_date = "2026-10-29"
+license = ""
+language_varieties = [ "pt-BR" ]
+size = "4B"
+base_model = "NVIDIA-Nemotron-3-Nano-4B-BF16"
+model_id = "ceia-research/lumi-4b"
+
+[[training_data]]
+name = "FinePDFs-Edu"
+url = "https://huggingface.co/datasets/HuggingFaceFW/finepdfs-edu"
+
+[[training_data]]
+name = "FineWeb2"
+url = "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2"
+
+[[training_data]]
+name = "GigaVerbo-v2"
+url = "https://huggingface.co/datasets/Polygl0t/gigaverbo-v2"
+
+[[training_data]]
+name = "Nemotron-CC-v2.1"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-CC-v2.1"
+
+[[training_data]]
+name = "Nemotron-Pretraining-Specialized-v1.1"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Specialized-v1.1"
+
+[[training_data]]
+name = "Nemotron-Pretraining-SFT-v1"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-SFT-v1"
+
+[[training_data]]
+name = "CEIA-Pretraining-High-Quality-Educational"
+url = ""
+
+[[training_data]]
+name = "CEIA-Pretraining-High-Quality-Synthetic"
+url = ""
+
+[[training_data]]
+name = "CEIA-Pretraining-High-Quality-Translated-To-Portuguese"
+url = ""
+
+[[training_data]]
+name = "Nemotron-SFT-Multilingual-v2"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Multilingual-v2"
+
+[[training_data]]
+name = "Nemotron-SFT-Instruction-Following-Chat-v2"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v2"
+
+[[training_data]]
+name = "Nemotron-SFT-Instruction-Following-Chat-v3"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Instruction-Following-Chat-v3"
+
+[[training_data]]
+name = "Nemotron-Science-v1"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-Science-v1"
+
+[[training_data]]
+name = "Nemotron-SFT-Safety-v2"
+url = "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Safety-v2"
+
+[[training_data]]
+name = "CEIA-Portuguese-Instruction-Following-Chat"
+url = ""
+
+[[training_data]]
+name = "CEIA-Educational-SFT-Portuguese"
+url = ""
+
+[[training_data]]
+name = "CEIA-Portuguese-Chat"
+url = ""
+
+[[origin]]
+name = "CEIA-UFG"
+url = "https://ceia.ufg.br/"
+
+[weight_availability]
+available_now = true
+url = "https://huggingface.co/ceia-research/lumi-4b"
+
+[public_api_availability]
+available_now = false
+
+[online_chat_availability]
+available_now = false
+
+[knowledge_cutoff]
+date = "2024-09"
+type = "possibly_later"

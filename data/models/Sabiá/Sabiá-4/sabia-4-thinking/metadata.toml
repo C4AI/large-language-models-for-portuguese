@@ -1,0 +1,7 @@
+name = "Sabiá-4 Thinking"
+url = "https://www.maritaca.ai/blog/sabia-4-thinking/"
+release_date = "2026-06-23"
+model_id = "sabia-4-thinking"
+
+[online_chat_availability]
+available_now = false

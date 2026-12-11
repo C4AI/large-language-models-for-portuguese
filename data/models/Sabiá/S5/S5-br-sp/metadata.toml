@@ -1,0 +1,5 @@
+name = "S5 BR-SP"
+model_id = "S5-br-sp"
+
+[online_chat_availability]
+available_now = false

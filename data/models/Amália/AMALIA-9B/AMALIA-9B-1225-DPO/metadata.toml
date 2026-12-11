@@ -1,0 +1,40 @@
+name = "AMALIA-9B-1225-DPO"
+url = "https://huggingface.co/amalia-llm/AMALIA-9B-1225-DPO"
+base_model = "AMALIA-9B-1225-SFT"
+model_id = "amalia-llm/AMALIA-9B-1225-DPO"
+
+[[training_data]]
+name = "Arquivo.pt"
+url = "https://arquivo.pt/"
+
+[[training_data]]
+name = "EuroLLM pre-training data"
+url = "https://arxiv.org/abs/2506.04079"
+
+[[training_data]]
+name = "Stack-v2"
+url = "https://arxiv.org/abs/2402.19173"
+
+[[training_data]]
+name = "needle-llama3-16x8k"
+url = "https://huggingface.co/datasets/lvwerra/needle-llama3-16x8k"
+
+[[training_data]]
+name = "needle_32k_finetuning_dataset"
+url = "https://huggingface.co/datasets/nanotron/needle_32k_finetuning_dataset"
+
+[[training_data]]
+name = "AMALIA-LLM-0626-SFT-Dataset"
+url = "https://huggingface.co/datasets/amalia-llm/AMALIA-LLM-0626-SFT-Dataset"
+
+[[training_data]]
+name = "amalia-llm/DPO-Dataset"
+url = "https://huggingface.co/datasets/amalia-llm/DPO-Dataset"
+
+[weight_availability]
+available_now = true
+url = "https://huggingface.co/amalia-llm/AMALIA-9B-1225-DPO"
+
+[knowledge_cutoff]
+date = ""
+type = ""

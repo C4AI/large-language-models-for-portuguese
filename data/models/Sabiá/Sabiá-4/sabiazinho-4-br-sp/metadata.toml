@@ -1,0 +1,7 @@
+name = "Sabiazinho-4 BR-SP"
+url = "https://www.maritaca.ai/blog/inferencia-no-brasil/"
+release_date = "2026-06-24"
+model_id = "sabiazinho-4-br-sp"
+
+[online_chat_availability]
+available_now = false

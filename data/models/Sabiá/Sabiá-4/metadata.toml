@@ -1,0 +1,17 @@
+name = "Sabiá-4"
+license = "proprietary"
+language_varieties = [ "pt-BR" ]
+size = ""
+base_model = ""
+training_data = []
+
+[weight_availability]
+available_now = false
+
+[knowledge_cutoff]
+date = ""
+type = ""
+
+[public_api_availability]
+available_now = true
+url = "https://docs.maritaca.ai/pt/modelos"

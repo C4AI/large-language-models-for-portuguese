@@ -1,0 +1,27 @@
+name = "AMALIAGuard-4B"
+url = "https://huggingface.co/amalia-llm/amaliaguard-4b"
+release_date = "2026-07-01"
+license = ""
+size = "4B"
+base_model = "Qwen3Guard-Gen-4B"
+model_id = "amalia-llm/amaliaguard-4b"
+
+[[training_data]]
+name = "Synthetic AART safety dataset (pt-PT and English)"
+url = ""
+
+[[training_data]]
+name = "WildGuardMix"
+url = "https://huggingface.co/datasets/allenai/wildguardmix"
+
+[[training_data]]
+name = "ToxicChat"
+url = "https://huggingface.co/datasets/lmsys/toxic-chat"
+
+[weight_availability]
+available_now = true
+url = "https://huggingface.co/amalia-llm/amaliaguard-4b"
+
+[knowledge_cutoff]
+date = ""
+type = ""
